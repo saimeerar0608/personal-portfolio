@@ -1,0 +1,52 @@
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to bottom right, #ffd6e8, #cce7ff);
+}
+
+/* Header with soft gradient */
+header {
+    text-align: center;
+    padding: 10px;
+    background: linear-gradient(to right, #ffc1dc, #b3ddff);
+}
+
+header img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    margin-bottom: 10px;
+}
+
+section {
+    margin: 20px;
+}
+
+/* Project boxes */
+.project {
+    width: 200px;
+    height: 200px;
+    border: 1px solid #ccc;
+    margin: 10px;
+    display: inline-block;
+    text-align: center;
+    line-height: 200px;
+    background-color: #fff0f6; /* very light pink */
+}
+
+h1, h2 {
+    color: #333;
+}
+
+/* Bio & Work sections */
+#bio, #work {
+    background-color: #eaf4ff; /* soft sky blue */
+    padding: 15px;
+    border-radius: 10px;
+}
+
+/* Footer */
+footer {
+    background: linear-gradient(to right, #ffc1dc, #b3ddff);
+    text-align: center;
+    padding: 10px;
+}
